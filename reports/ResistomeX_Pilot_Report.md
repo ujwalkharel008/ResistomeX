@@ -18,7 +18,7 @@ Candidate genomes were screened using project-defined quality criteria:
 
 Eligible genomes required human host information, geographic location, collection year, and isolation-source metadata.
 
-Thirty genomes were selected from ten countries or geographic locations, with three genomes per location. Selection was based on metadata and genome quality, not AMR results.
+Thirty genomes were selected from the quality-screened, metadata-eligible pool, comprising three genomes from each of ten geographic locations. Selection used a fixed random seed (20261203) and was independent of AMR detection results.
 
 ### AMR detection
 
@@ -41,7 +41,7 @@ AMRFinderPlus produced 1,382 total detection records:
 
 The 640 AMR records included both gene/allele detections and point mutations. A total of 120 unique AMR determinant symbols were identified across the pilot dataset.
 
-Beta-lactam, fosfomycin, and efflux-associated AMR class annotations were detected in all 30 genomes. Quinolone and aminoglycoside class annotations were detected in 27 of 30 genomes.
+AMRFinderPlus class annotations for beta-lactam, fosfomycin, and efflux-associated determinants were observed in all 30 genomes. Quinolone and aminoglycoside annotations were each observed in 27 genomes (90%). Class categories may overlap because individual genomes can contain multiple determinants.
 
 The number of unique AMR determinants per genome varied from 5 to 37.
 
@@ -65,6 +65,7 @@ The number of unique AMR determinants per genome varied from 5 to 37.
 The pilot demonstrates variation in detected AMR determinant profiles among the selected genomes. Several AMR class annotations were widespread in this dataset.
 
 These findings describe genomic annotations, not phenotypic antimicrobial susceptibility. Detection of a gene or mutation does not by itself establish clinical resistance. Some detected features, including intrinsic or chromosomal determinants, require careful biological interpretation.
+Detection frequency should not be equated with acquired resistance. Some features, such as fosA and efflux-associated genes, may represent intrinsic or chromosomally encoded characteristics of K. pneumoniae. Their biological significance should be assessed in the context of gene function, genomic location, and established resistance mechanisms.
 
 ## 5. Limitations
 
@@ -75,6 +76,7 @@ These findings describe genomic annotations, not phenotypic antimicrobial suscep
 - Isolation-source annotations may contain non-standard or ambiguous values.
 - No phenotypic antimicrobial susceptibility results were included.
 - AMRFinderPlus detections depend on database content, thresholds, and annotation quality.
+- Equal sampling across locations was used to support descriptive comparisons, rather than to reflect the underlying geographic distribution of available NCBI assemblies.
 
 ## 6. Conclusion
 
