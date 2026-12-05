@@ -1,0 +1,378 @@
+Country	Determinant	Genomes detected	Genomes sampled	Percentage
+Australia	aac(3)-IId	1	3	33.3
+Australia	aac(6')-Ib-cr	1	3	33.3
+Australia	aac(6')-Ib-cr5	1	3	33.3
+Australia	aac(6')-Ib4	1	3	33.3
+Australia	aadA2	1	3	33.3
+Australia	ant(2'')-Ia	1	3	33.3
+Australia	aph(3'')-Ib	2	3	66.7
+Australia	aph(6)-Id	2	3	66.7
+Australia	arr-3	1	3	33.3
+Australia	blaCTX-M-9	1	3	33.3
+Australia	blaIMP-4	1	3	33.3
+Australia	blaOXA-1	1	3	33.3
+Australia	blaSHV-1	1	3	33.3
+Australia	blaSHV-11	2	3	66.7
+Australia	blaSHV-12	2	3	66.7
+Australia	blaTEM-1	1	3	33.3
+Australia	catA2	1	3	33.3
+Australia	catB3	1	3	33.3
+Australia	dfrA12	1	3	33.3
+Australia	dfrA19	2	3	66.7
+Australia	dfrA50	1	3	33.3
+Australia	emrD	3	3	100.0
+Australia	fosA	3	3	100.0
+Australia	gyrA_S83I	1	3	33.3
+Australia	mcr-9.1	1	3	33.3
+Australia	mcr-9.2	1	3	33.3
+Australia	mph(A)	1	3	33.3
+Australia	mrx(A)	1	3	33.3
+Australia	ompK35_I25KfsTer39	1	3	33.3
+Australia	oqxA	1	3	33.3
+Australia	oqxA10	2	3	66.7
+Australia	oqxB	1	3	33.3
+Australia	oqxB19	1	3	33.3
+Australia	oqxB32	1	3	33.3
+Australia	parC_S80I	1	3	33.3
+Australia	qnrA1	1	3	33.3
+Australia	qnrB2	1	3	33.3
+Australia	ramR_K51Ter	1	3	33.3
+Australia	sul1	2	3	66.7
+Australia	sul2	1	3	33.3
+Australia	tet(D)	1	3	33.3
+Canada	aac(3)-IId	1	3	33.3
+Canada	aac(6')-Ib	1	3	33.3
+Canada	aac(6')-Ib-cr5	1	3	33.3
+Canada	aadA1	1	3	33.3
+Canada	aadA2	3	3	100.0
+Canada	aph(3')-VI	1	3	33.3
+Canada	armA	1	3	33.3
+Canada	arr-2	1	3	33.3
+Canada	blaCTX-M-15	2	3	66.7
+Canada	blaNDM-1	2	3	66.7
+Canada	blaNDM-5	2	3	66.7
+Canada	blaOXA-1	1	3	33.3
+Canada	blaOXA-232	3	3	100.0
+Canada	blaSHV-11	3	3	100.0
+Canada	blaSHV-28	1	3	33.3
+Canada	blaTEM-1	3	3	100.0
+Canada	ble	3	3	100.0
+Canada	catA1	2	3	66.7
+Canada	catB3	1	3	33.3
+Canada	cmlA5	1	3	33.3
+Canada	dfrA1	1	3	33.3
+Canada	dfrA12	3	3	100.0
+Canada	dfrA14	2	3	66.7
+Canada	emrD	3	3	100.0
+Canada	ere(A)	1	3	33.3
+Canada	erm(B)	2	3	66.7
+Canada	fosA	3	3	100.0
+Canada	gyrA_D87G	1	3	33.3
+Canada	gyrA_S83I	2	3	66.7
+Canada	gyrA_S83Y	1	3	33.3
+Canada	mph(A)	2	3	66.7
+Canada	mph(E)	1	3	33.3
+Canada	mrx(A)	2	3	66.7
+Canada	msr(E)	1	3	33.3
+Canada	ompK35_N116PfsTer1	2	3	66.7
+Canada	ompK36_D135DGD	1	3	33.3
+Canada	oqxA	3	3	100.0
+Canada	oqxB	3	3	100.0
+Canada	parC_S80I	3	3	100.0
+Canada	qnrB1	1	3	33.3
+Canada	qnrS1	2	3	66.7
+Canada	rmtB1	2	3	66.7
+Canada	sat2	1	3	33.3
+Canada	sul1	3	3	100.0
+Canada	tet(D)	1	3	33.3
+China	aadA2	1	3	33.3
+China	aadA8	1	3	33.3
+China	ant(2'')-Ia	1	3	33.3
+China	aph(3'')-Ib	1	3	33.3
+China	aph(6)-Id	1	3	33.3
+China	blaSHV-11	2	3	66.7
+China	blaSHV-12	1	3	33.3
+China	blaTEM-1	1	3	33.3
+China	cmlA10	1	3	33.3
+China	dfrA12	1	3	33.3
+China	dfrA50	1	3	33.3
+China	emrD	3	3	100.0
+China	fosA	2	3	66.7
+China	fosA5	1	3	33.3
+China	gyrA_D87G	2	3	66.7
+China	gyrA_S83I	2	3	66.7
+China	ompK35_N29TfsTer34	2	3	66.7
+China	ompK36_D135DGD	2	3	66.7
+China	oqxA	1	3	33.3
+China	oqxB5	1	3	33.3
+China	parC_S80I	2	3	66.7
+China	rmtB1	1	3	33.3
+China	sul1	1	3	33.3
+India	aac(6')-Ib	1	3	33.3
+India	aac(6')-Ib-cr5	1	3	33.3
+India	aadA2	1	3	33.3
+India	aph(3')-Ia	1	3	33.3
+India	arr-2	1	3	33.3
+India	blaCTX-M	2	3	66.7
+India	blaCTX-M-15	2	3	66.7
+India	blaOXA-1	1	3	33.3
+India	blaOXA-232	1	3	33.3
+India	blaSHV-1	1	3	33.3
+India	blaSHV-11	1	3	33.3
+India	blaSHV-28	1	3	33.3
+India	blaTEM-1	2	3	66.7
+India	catA1	1	3	33.3
+India	catB	1	3	33.3
+India	catB3	1	3	33.3
+India	dfrA12	1	3	33.3
+India	emrD	3	3	100.0
+India	fosA	3	3	100.0
+India	gyrA_D87A	1	3	33.3
+India	gyrA_S83F	1	3	33.3
+India	gyrA_S83I	1	3	33.3
+India	mph(A)	1	3	33.3
+India	mrx(A)	1	3	33.3
+India	ompK35_Y108TerfsTer0	1	3	33.3
+India	oqxA	3	3	100.0
+India	oqxB	2	3	66.7
+India	oqxB19	1	3	33.3
+India	parC_S80I	2	3	66.7
+India	qnrS1	1	3	33.3
+India	ramR_A19V	1	3	33.3
+India	rmtF1	1	3	33.3
+India	sul1	1	3	33.3
+India	tet(A)	1	3	33.3
+South Africa	aac(3)-IIe	1	3	33.3
+South Africa	aac(6')-Ib	1	3	33.3
+South Africa	aac(6')-Ib-cr5	3	3	100.0
+South Africa	aadA1	1	3	33.3
+South Africa	aadA16	1	3	33.3
+South Africa	aadA2	1	3	33.3
+South Africa	aph(3'')-Ib	2	3	66.7
+South Africa	aph(3')-Ia	1	3	33.3
+South Africa	aph(6)-Id	2	3	66.7
+South Africa	armA	1	3	33.3
+South Africa	arr-2	1	3	33.3
+South Africa	arr-3	1	3	33.3
+South Africa	blaCTX-M-15	3	3	100.0
+South Africa	blaNDM-1	2	3	66.7
+South Africa	blaOXA-1	2	3	66.7
+South Africa	blaOXA-181	1	3	33.3
+South Africa	blaOXA-232	1	3	33.3
+South Africa	blaOXA-48	1	3	33.3
+South Africa	blaSHV-1	1	3	33.3
+South Africa	blaSHV-11	2	3	66.7
+South Africa	blaTEM-1	2	3	66.7
+South Africa	ble	1	3	33.3
+South Africa	catA1	1	3	33.3
+South Africa	catA2	1	3	33.3
+South Africa	catB3	2	3	66.7
+South Africa	cmlA5	1	3	33.3
+South Africa	dfrA12	1	3	33.3
+South Africa	dfrA14	1	3	33.3
+South Africa	dfrA27	1	3	33.3
+South Africa	emrD	3	3	100.0
+South Africa	ere(A)	1	3	33.3
+South Africa	fosA	3	3	100.0
+South Africa	gyrA_S83I	1	3	33.3
+South Africa	mph(A)	1	3	33.3
+South Africa	mph(E)	2	3	66.7
+South Africa	mrx(A)	1	3	33.3
+South Africa	msr(E)	2	3	66.7
+South Africa	ompK35_N116PfsTer1	1	3	33.3
+South Africa	oqxA	2	3	66.7
+South Africa	oqxA10	1	3	33.3
+South Africa	oqxB	1	3	33.3
+South Africa	oqxB25	1	3	33.3
+South Africa	oqxB5	1	3	33.3
+South Africa	parC_S80I	1	3	33.3
+South Africa	qnrB6	1	3	33.3
+South Africa	qnrS1	2	3	66.7
+South Africa	sul1	3	3	100.0
+South Africa	sul2	2	3	66.7
+South Africa	tet(D)	1	3	33.3
+South Korea	aac(3)-IIe	2	3	66.7
+South Korea	aac(6')-Ib-cr5	2	3	66.7
+South Korea	aph(3'')-Ib	3	3	100.0
+South Korea	aph(6)-Id	3	3	100.0
+South Korea	blaCTX-M-15	2	3	66.7
+South Korea	blaKPC-2	3	3	100.0
+South Korea	blaOXA	1	3	33.3
+South Korea	blaOXA-1	2	3	66.7
+South Korea	blaSHV-11	2	3	66.7
+South Korea	blaSHV-28	3	3	100.0
+South Korea	blaTEM-1	3	3	100.0
+South Korea	catB3	2	3	66.7
+South Korea	dfrA14	3	3	100.0
+South Korea	emrD	3	3	100.0
+South Korea	fosA	3	3	100.0
+South Korea	gyrA_S83I	3	3	100.0
+South Korea	nfsB_V143CfsTer11	1	3	33.3
+South Korea	oqxA	3	3	100.0
+South Korea	oqxB19	3	3	100.0
+South Korea	parC_S80I	3	3	100.0
+South Korea	qnrB1	3	3	100.0
+South Korea	sul2	3	3	100.0
+South Korea	tet(A)	3	3	100.0
+Taiwan	aac(3)-IId	2	3	66.7
+Taiwan	aac(6')-Ib-cr5	2	3	66.7
+Taiwan	aadA16	2	3	66.7
+Taiwan	aadA2	1	3	33.3
+Taiwan	aph(3'')-Ib	3	3	100.0
+Taiwan	aph(3')-Ia	1	3	33.3
+Taiwan	aph(6)-Id	3	3	100.0
+Taiwan	arr-3	2	3	66.7
+Taiwan	blaCTX-M-14	2	3	66.7
+Taiwan	blaCTX-M-15	1	3	33.3
+Taiwan	blaDHA-1	2	3	66.7
+Taiwan	blaOXA-181	1	3	33.3
+Taiwan	blaOXA-48	1	3	33.3
+Taiwan	blaSHV-1	1	3	33.3
+Taiwan	blaSHV-11	2	3	66.7
+Taiwan	blaTEM	1	3	33.3
+Taiwan	blaTEM-1	2	3	66.7
+Taiwan	blaTEM-31	1	3	33.3
+Taiwan	catA1	1	3	33.3
+Taiwan	dfrA12	1	3	33.3
+Taiwan	dfrA27	2	3	66.7
+Taiwan	dfrA50	2	3	66.7
+Taiwan	emrD	3	3	100.0
+Taiwan	erm(42)	2	3	66.7
+Taiwan	floR2	1	3	33.3
+Taiwan	fosA	3	3	100.0
+Taiwan	gyrA_D87N	1	3	33.3
+Taiwan	gyrA_S83F	1	3	33.3
+Taiwan	gyrA_S83I	2	3	66.7
+Taiwan	mph(A)	1	3	33.3
+Taiwan	mrx(A)	1	3	33.3
+Taiwan	ompK35_A346RfsTer2	1	3	33.3
+Taiwan	ompK35_S233LfsTer20	1	3	33.3
+Taiwan	ompK36_T136TDT	1	3	33.3
+Taiwan	oqxA	3	3	100.0
+Taiwan	oqxB	2	3	66.7
+Taiwan	oqxB32	1	3	33.3
+Taiwan	parC_E84K	1	3	33.3
+Taiwan	parC_S80I	2	3	66.7
+Taiwan	qnrB4	2	3	66.7
+Taiwan	qnrS1	1	3	33.3
+Taiwan	rmtB1	1	3	33.3
+Taiwan	sul1	3	3	100.0
+Taiwan	sul2	3	3	100.0
+Taiwan	tet(A)	1	3	33.3
+Taiwan	tet(G)	1	3	33.3
+Thailand	aac(3)-IId	1	3	33.3
+Thailand	aac(6')-Ib	1	3	33.3
+Thailand	aac(6')-Ib-cr5	1	3	33.3
+Thailand	aacA16	1	3	33.3
+Thailand	aadA16	1	3	33.3
+Thailand	ant(2'')-Ia	1	3	33.3
+Thailand	aph(3'')-Ib	3	3	100.0
+Thailand	aph(3')-Ia	1	3	33.3
+Thailand	aph(6)-Id	3	3	100.0
+Thailand	arr-3	1	3	33.3
+Thailand	blaCMY-2	1	3	33.3
+Thailand	blaCTX-M-15	2	3	66.7
+Thailand	blaNDM-1	1	3	33.3
+Thailand	blaOXA-48	1	3	33.3
+Thailand	blaSHV-1	1	3	33.3
+Thailand	blaSHV-11	1	3	33.3
+Thailand	blaSHV-12	1	3	33.3
+Thailand	blaSHV-28	1	3	33.3
+Thailand	blaSHV_C-112A	1	3	33.3
+Thailand	blaTEM	1	3	33.3
+Thailand	blaTEM-1	1	3	33.3
+Thailand	ble	1	3	33.3
+Thailand	catA1	1	3	33.3
+Thailand	cmlA5	1	3	33.3
+Thailand	dfrA14	2	3	66.7
+Thailand	dfrA27	1	3	33.3
+Thailand	dfrA5	1	3	33.3
+Thailand	dfrA50	1	3	33.3
+Thailand	emrD	3	3	100.0
+Thailand	floR	1	3	33.3
+Thailand	fosA	3	3	100.0
+Thailand	gyrA_D87A	1	3	33.3
+Thailand	gyrA_S83F	1	3	33.3
+Thailand	gyrA_S83I	1	3	33.3
+Thailand	gyrA_S83Y	1	3	33.3
+Thailand	mph(A)	1	3	33.3
+Thailand	mrx(A)	1	3	33.3
+Thailand	oqxA	3	3	100.0
+Thailand	oqxB	2	3	66.7
+Thailand	oqxB5	1	3	33.3
+Thailand	parC_S80I	2	3	66.7
+Thailand	qnrB1	1	3	33.3
+Thailand	qnrS1	1	3	33.3
+Thailand	qnrVC4	1	3	33.3
+Thailand	ramR_A19V	1	3	33.3
+Thailand	sul1	1	3	33.3
+Thailand	sul2	3	3	100.0
+Thailand	tet(A)	3	3	100.0
+Thailand	tet(D)	1	3	33.3
+Thailand	tet(M)	1	3	33.3
+USA	aac(3)-IIe	1	3	33.3
+USA	aac(6')-Ib	2	3	66.7
+USA	aac(6')-Ib-cr5	1	3	33.3
+USA	aadA1	2	3	66.7
+USA	aadA2	1	3	33.3
+USA	aph(3'')-Ib	2	3	66.7
+USA	aph(3')-Ia	1	3	33.3
+USA	aph(3')-VI	1	3	33.3
+USA	aph(6)-Id	2	3	66.7
+USA	blaCTX-M-15	2	3	66.7
+USA	blaKPC-2	1	3	33.3
+USA	blaKPC-3	1	3	33.3
+USA	blaNDM-5	1	3	33.3
+USA	blaOXA-1	1	3	33.3
+USA	blaOXA-9	2	3	66.7
+USA	blaSHV-11	2	3	66.7
+USA	blaSHV-12	1	3	33.3
+USA	blaTEM-1	3	3	100.0
+USA	ble	1	3	33.3
+USA	catB3	1	3	33.3
+USA	dfrA14	2	3	66.7
+USA	dfrA5	1	3	33.3
+USA	dfrA50	1	3	33.3
+USA	emrD	3	3	100.0
+USA	fosA	3	3	100.0
+USA	gyrA_S83I	2	3	66.7
+USA	mph(A)	2	3	66.7
+USA	mrx(A)	2	3	66.7
+USA	ompK35_E42RfsTer47	1	3	33.3
+USA	ompK35_R60LfsTer31	1	3	33.3
+USA	ompK36_D135DGD	1	3	33.3
+USA	oqxA	3	3	100.0
+USA	oqxB	3	3	100.0
+USA	parC_S80I	2	3	66.7
+USA	qnrB1	1	3	33.3
+USA	qnrS1	1	3	33.3
+USA	ramR_A19V	1	3	33.3
+USA	sul1	2	3	66.7
+USA	sul2	2	3	66.7
+USA	tet(A)	1	3	33.3
+United Kingdom	aac(3)-IIe	2	3	66.7
+United Kingdom	aac(6')-Ib-cr5	2	3	66.7
+United Kingdom	acrR_M109I	1	3	33.3
+United Kingdom	aph(3'')-Ib	3	3	100.0
+United Kingdom	aph(6)-Id	3	3	100.0
+United Kingdom	blaCTX-M-15	2	3	66.7
+United Kingdom	blaKPC-2	1	3	33.3
+United Kingdom	blaOXA-1	2	3	66.7
+United Kingdom	blaSHV-1	3	3	100.0
+United Kingdom	blaTEM-1	3	3	100.0
+United Kingdom	blaTEM-15	1	3	33.3
+United Kingdom	catB3	2	3	66.7
+United Kingdom	dfrA14	2	3	66.7
+United Kingdom	dfrA19	1	3	33.3
+United Kingdom	emrD	3	3	100.0
+United Kingdom	fosA	3	3	100.0
+United Kingdom	fosA7	3	3	100.0
+United Kingdom	ompK35_E132K	2	3	66.7
+United Kingdom	oqxA	3	3	100.0
+United Kingdom	oqxB	2	3	66.7
+United Kingdom	oqxB19	1	3	33.3
+United Kingdom	qnrB1	2	3	66.7
+United Kingdom	qnrB2	1	3	33.3
+United Kingdom	sul1	1	3	33.3
+United Kingdom	sul2	2	3	66.7
+United Kingdom	tet(A)	2	3	66.7

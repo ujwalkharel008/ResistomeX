@@ -1,0 +1,28 @@
+# macOS
+.DS_Store
+.AppleDouble
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.env
+
+# R
+.Rhistory
+.RData
+.Rproj.user/
+
+# Raw downloaded genome data
+data/raw/
+
+# Large NCBI metadata dump
+data/metadata/klebsiella_summary.jsonl
+
+# Temporary files and logs
+*.tmp
+*.log
+logs/
+
+# Compressed downloads
+*.zip
